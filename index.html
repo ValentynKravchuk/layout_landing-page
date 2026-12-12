@@ -1,0 +1,461 @@
+<!--#region head  -->
+<!doctype html>
+<html
+  lang="en"
+  class="page"
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>MyBike</title>
+    <link
+      rel="shortcut icon"
+      href="/layout_landing-page/assets/favicon-1_3wPgVC.png"
+      type="image/x-icon"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="src/scripts/main.js"
+      defer
+    ></script>
+    <link rel="stylesheet" crossorigin href="/layout_landing-page/assets/index-DNoTV8Pd.css">
+  </head>
+  <!--#endregion -->
+
+  <!-- #region header -->
+
+  <body class="page__body">
+    <header class="header">
+      <div class="top-bar">
+        <a
+          href="#"
+          class="top-bar__logo"
+        >
+          <img
+            src="data:image/png;base64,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"
+            alt="MyBike logo"
+            class="top-bar__img"
+          />
+        </a>
+
+        <div class="top-bar__icons">
+          <a
+            href="tel:+12345555555"
+            class="icon icon--phone"
+            data-phone="+1 234 5555-55-55"
+            aria-label="Call us: +1 234 5555-55-55"
+          ></a>
+
+          <a
+            href="#menu"
+            class="icon icon--menu"
+          ></a>
+        </div>
+      </div>
+
+      <div class="header__bottom">
+        <h1 class="header__title">Take the Streets</h1>
+      </div>
+    </header>
+
+    <aside
+      class="menu page__menu"
+      id="menu"
+    >
+      <div class="top-bar menu__top">
+        <a
+          href="#"
+          class="top-bar__logo"
+        >
+          <img
+            src="data:image/png;base64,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"
+            alt="Bose logo"
+            class="top-bar__img"
+          />
+        </a>
+
+        <a
+          href="#"
+          class="icon icon--close"
+        ></a>
+      </div>
+
+      <div class="menu__content">
+        <nav class="nav menu__nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a
+                class="nav__link"
+                href="#"
+              >
+                Home
+              </a>
+            </li>
+            <li class="nav__item">
+              <a
+                class="nav__link"
+                href="#move-free"
+              >
+                About Us
+              </a>
+            </li>
+            <li class="nav__item">
+              <a
+                class="nav__link"
+                href="#compare-bike"
+              >
+                Compare Bikes
+              </a>
+            </li>
+            <li class="nav__item">
+              <a
+                class="nav__link"
+                href="#details"
+              >
+                Details
+              </a>
+            </li>
+            <li class="nav__item">
+              <a
+                class="nav__link"
+                href="#contacts"
+              >
+                Contacts
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <a
+          href="tel:+12345555-55-55"
+          class="menu__phone-number"
+        >
+          +1 234 5555-55-55
+        </a>
+
+        <a
+          href="tel:+1 234 5555-55-55"
+          class="menu__call-to-order"
+        >
+          Book a test ride
+        </a>
+      </div>
+    </aside>
+    <!-- #endregion -->
+
+    <main class="main">
+      <!-- #region move-free -->
+      <section
+        class="move-free"
+        id="move-free"
+      >
+        <div class="move-free__container">
+          <h2 class="move-free__title">Move Free</h2>
+          <p class="move-free__text">
+            Shift your ride, not gears. Find the fastest way to move in the city
+            as the bike adapts intuitively to power the speed you need.
+          </p>
+        </div>
+      </section>
+      <!-- #endregion -->
+
+      <!--#region compare-bike  -->
+      <section
+        class="compare-bike"
+        id="compare-bike"
+      >
+        <div class="compare-bike__container">
+          <h2 class="compare-bike__title">Compare bike</h2>
+          <ul class="compare-bike__list">
+            <li class="compare-bike__item">
+              <img
+                src="/layout_landing-page/assets/sporty-4-BN5P0PIZ.png"
+                alt="Sporty 4"
+                class="compare-bike__img"
+              />
+              <h3 class="compare-bike__name">Sporty 4</h3>
+              <p class="compare-bike__category">
+                The iconic frame brought to a new performance height as a
+                sporty, active ride.
+              </p>
+              <p class="compare-bike__price">$ 2 590</p>
+            </li>
+            <li class="compare-bike__item">
+              <img
+                src="/layout_landing-page/assets/ride-ST-CS3Nwiw9.png"
+                alt="Ride in town ST"
+                class="compare-bike__img"
+              />
+              <h3 class="compare-bike__name">Ride in town ST</h3>
+              <p class="compare-bike__category">
+                An open frame for an upright riding position as the most
+                comfortable ride in town.
+              </p>
+              <p class="compare-bike__price">$ 2 590</p>
+            </li>
+            <li class="compare-bike__item">
+              <img
+                src="/layout_landing-page/assets/agile-ride-3-BdSlOzLf.png"
+                alt="Agile ride 3"
+                class="compare-bike__img"
+              />
+              <h3 class="compare-bike__name">Agile ride 3</h3>
+              <p class="compare-bike__category">
+                The lightweight frame that has earned its street tread as a
+                sleek, agile ride.
+              </p>
+              <p class="compare-bike__price">$ 2 090</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!--#endregion  -->
+
+      <!-- #region details -->
+      <section
+        class="details"
+        id="details"
+      >
+        <div class="details__container">
+          <h2 class="details__title">The Details</h2>
+          <div class="details__photo">
+            <div class="details__imgs">
+              <picture>
+                <source
+                  media="(min-width:1260px)"
+                  srcset="/layout_landing-page/assets/auto-unlock-1-desktop-4bSjayT7.png"
+                />
+                <source
+                  media="(min-width:744px)"
+                  srcset="/layout_landing-page/assets/auto-unlock-1-tablet-DycetceX.png"
+                />
+                <img
+                  src="/layout_landing-page/assets/auto-unlock-1-mobile-BxOO5Fp4.png"
+                  alt="Auto unlock"
+                  class="details__img"
+                />
+              </picture>
+
+              <picture>
+                <source
+                  media="(min-width:1260px)"
+                  srcset="/layout_landing-page/assets/auto-unlock-2-desktop-DXdirUaf.png"
+                />
+                <source
+                  media="(min-width:744px)"
+                  srcset="/layout_landing-page/assets/auto-unlock-2-tablet-QXhEtxUC.png"
+                />
+                <img
+                  src="/layout_landing-page/assets/auto-unlock-2-mobile-BVPdlrdM.png"
+                  alt="Auto unlock"
+                  class="details__img"
+                />
+              </picture>
+            </div>
+            <h3 class="details__name">Auto Unlock</h3>
+            <p class="details__text">
+              The app senses when you're nearby to unlock automatically. GPS
+              tracking so you know where your bike is and can track it anytime.
+            </p>
+          </div>
+
+          <div class="details__photo">
+            <div class="details__imgs">
+              <picture>
+                <source
+                  media="(min-width:1260px)"
+                  srcset="/layout_landing-page/assets/back-light-desktop-D_kIlQbn.png"
+                />
+                <source
+                  media="(min-width:744px)"
+                  srcset="/layout_landing-page/assets/back-light-tablet-BwnEsKog.png"
+                />
+                <img
+                  src="/layout_landing-page/assets/back-light-mobile-fMCx9PXP.png"
+                  alt="Range & Integrated lights"
+                  class="details__img"
+                />
+              </picture>
+
+              <picture>
+                <source
+                  media="(min-width:1260px)"
+                  srcset="/layout_landing-page/assets/front-light-desktop-CDeghfpa.png"
+                />
+                <source
+                  media="(min-width:744px)"
+                  srcset="/layout_landing-page/assets/front-light-tablet-BZ7sv8xe.png"
+                />
+                <img
+                  src="/layout_landing-page/assets/front-light-mobile-Cv62vw0q.png"
+                  alt="Range & Integrated lights"
+                  class="details__img"
+                />
+              </picture>
+            </div>
+            <h3 class="details__name">Range & Integrated lights</h3>
+            <p class="details__text">
+              The removable battery has up to 70km battery autonomy and weighs
+              only 2.4 kg. Lights integrated into the frame give you always-on
+              visibility day and night.
+            </p>
+          </div>
+          <div class="details__photo">
+            <div class="details__imgs details__imgs--reverse">
+              <picture>
+                <source
+                  media="(min-width:1260px)"
+                  srcset="/layout_landing-page/assets/brakes-desktop-BjdykiIG.png"
+                />
+                <source
+                  media="(min-width:744px)"
+                  srcset="/layout_landing-page/assets/brakes-tablet-CvodHIF_.png"
+                />
+                <img
+                  src="/layout_landing-page/assets/brakes-mobile-93ZgI841.png"
+                  alt="Sunglasses"
+                  class="details__img"
+                />
+              </picture>
+
+              <picture>
+                <source
+                  media="(min-width:1260px)"
+                  srcset="/layout_landing-page/assets/bike-desktop-BERzsqTK.png"
+                />
+                <source
+                  media="(min-width:744px)"
+                  srcset="/layout_landing-page/assets/bike-tablet-0G8_UXN3.png"
+                />
+                <img
+                  src="/layout_landing-page/assets/bike-mobile-dSFaUJm2.png"
+                  alt="Sunglasses"
+                  class="details__img"
+                />
+              </picture>
+            </div>
+            <h3 class="details__name">Hydraulic disc brakes & Lightweight</h3>
+            <p class="details__text">
+              Brakes with total stopping power the second you make contact. The
+              removable battery has up to 70km battery autonomy and weighs only
+              2.4 kg. Lights integrated into the frame give you always-on
+              visibility day and night.
+            </p>
+          </div>
+          <button class="details__btn">Explore</button>
+        </div>
+      </section>
+
+      <!-- #endregion -->
+      <!-- #region contacts -->
+      <section
+        class="contacts"
+        id="contacts"
+      >
+        <div class="contacts__container">
+          <h2 class="contacts__title">Contact us</h2>
+          <div class="contacts__content-wrapper">
+            <form
+              class="contacts__form"
+              action="#"
+              onsubmit="this.reset(); return false;"
+            >
+              <input
+                class="contacts__name contacts--border-color"
+                id="name"
+                type="text"
+                name="name"
+                placeholder="Name"
+                required
+                minlength="2"
+              />
+
+              <input
+                class="contacts__email contacts--border-color"
+                id="email"
+                type="email"
+                name="email"
+                placeholder="Email"
+                required
+                minlength="8"
+                maxlength="50"
+              />
+
+              <textarea
+                class="contacts__message contacts--border-color"
+                id="message"
+                name="message"
+                placeholder="Message"
+                required
+                rows="6"
+              ></textarea>
+              <button
+                type="submit"
+                class="contacts__btn"
+              >
+                Send
+              </button>
+            </form>
+
+            <address class="contacts__address">
+              <div class="contacts__bottom">
+                <span class="contacts__label">Phone</span>
+                <a
+                  class="contacts__link"
+                  href="tel:+1 234 5555-55-55"
+                >
+                  +1 234 5555-55-55
+                </a>
+              </div>
+              <div class="contacts__bottom">
+                <span class="contacts__label">Email</span>
+                <a
+                  class="contacts__link"
+                  href="mailto:hello@miami.com"
+                >
+                  hello@miami.com
+                </a>
+              </div>
+
+              <div class="contacts__bottom">
+                <span class="contacts__label">Address</span>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=400+First+Ave+Suite+700+Minneapolis+MN+55401"
+                  target="_blank"
+                  class="contacts__link"
+                >
+                  <p class="contacts__value">
+                    400 first ave.
+                    <br />
+                    suite 700
+                    <br />
+                    Minneapolis, MN 55401
+                  </p>
+                </a>
+              </div>
+            </address>
+          </div>
+        </div>
+      </section>
+      <!-- #endregion -->
+    </main>
+
+    <!-- #region footer -->
+    <footer class="footer"></footer>
+    <!-- #endregion -->
+  </body>
+</html>
